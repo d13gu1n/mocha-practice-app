@@ -1,0 +1,26 @@
+{
+  "name": "mocha-practice-app",
+  "version": "0.0.1",
+  "description": "Mocha Practice App using JavaScript",
+  "homepage": "https://github.com/d13gu1n/mocha-practice-app#readme",
+  "bugs": {
+    "url": "https://github.com/d13gu1n/mocha-practice-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/d13gu1n/mocha-practice-app.git"
+  },
+  "license": "ISC",
+  "author": "dacevedom",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "dependencies": {
+    "mocha": "^11.7.5"
+  },
+  "devDependencies": {
+    "mongoose": "^8.20.1"
+  }
+}
