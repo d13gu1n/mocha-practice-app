@@ -1,4 +1,4 @@
-const Student = require("../App/student");
+const { Student } = require("../App/student");
 const assert = require("assert");
 
 describe("Create Records", () => {
